@@ -74,7 +74,7 @@ export default function CreatePage() {
       .select("*");
 
     if (postError) {
-      console.error("❌ Error creando el post:", postError);
+      console.error("❌ Error creando el post:", postError.message, postError.details, postError.hint);
       throw postError;
     }
 

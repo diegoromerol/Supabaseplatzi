@@ -133,7 +133,7 @@ export default function Home() {
         .order("created_at", { ascending: false });
 
       if (error) {
-        console.error("Error al obtener los posts:", error);
+        console.error("Error al obtener los posts:", error.message, error.details, error.hint);
       } else {
         setPosts(data);
       }
